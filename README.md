@@ -68,3 +68,7 @@ print(response.json())
 ## Pricing & Support
 
 Each API includes a free tier on RapidAPI for testing and integration. Open an issue in this repository for feature requests or bug reports.
+
+## Related Projects
+
+Tracking DePIN & bandwidth-sharing nodes alongside your homelab? Check out [depin-earnings-dashboard](https://github.com/michaelmcbryar-creator/depin-earnings-dashboard) — a zero-dependency Python + Docker dark-mode dashboard for Storj, Honeygain, Grass, EarnApp, and Traffmonetizer.
