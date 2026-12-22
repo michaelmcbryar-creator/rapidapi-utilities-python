@@ -1,6 +1,6 @@
 # Lightweight Python APIs (RapidAPI Collection)
 
-A collection of 7 fast, developer-ready REST APIs for AI/RAG pipelines, document extraction, image/QR processing, RSS/sitemap parsing, email deliverability, and SEO/crawler audits—hosted via RapidAPI with free tiers for testing.
+A collection of 8 fast, developer-ready REST APIs for AI/RAG pipelines, document extraction, image/QR processing, RSS/sitemap parsing, email deliverability, and SEO/crawler audits—hosted via RapidAPI with free tiers for testing.
 
 ## Available APIs
 
